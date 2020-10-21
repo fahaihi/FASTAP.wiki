@@ -1,5 +1,5 @@
 Welcome to the FASTAP wiki!
-
+![](https://github.com/fahaihi/FASTAP/blob/master/1.JPG)
 It was a chance to get together, and it was a chance to get into computational
 biology And bioinformatics. As the intersection of computer science and
 biology, sequence alignment is always one of its main themes Similar software
